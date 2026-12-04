@@ -9,11 +9,10 @@ paste the original prompt here
 
 ## Improved prompt (after)
 ```
-ROLE:
-TASK:
-CONTEXT:
-INSTRUCTIONS / CONSTRAINTS:
-FORMAT / AUDIENCE / TONE:
+ROLE: You are a biology teacher
+TASK: Explain Photosynthesis to a class 8 student
+CONTEXT: The student is having an examination. 
+INSTRUCTIONS : Need to respond in 5 bullet points , under 100 words , with one real life example
 ```
 
 ## Scores (1 to 5)
